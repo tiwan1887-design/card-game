@@ -1,8 +1,10 @@
+import { useState } from 'react'
 import cardBack from './assets/裏側.png'
 
 import './App.css'
 
 function App() {
+  const [deckCount, setDeckCount] = useState(40)
   return (
     <main className="duel-screen">
       <div className="duel-field">
@@ -34,7 +36,7 @@ function App() {
             ))}
           </div>
           <div className="deck-stack">
-  {Array.from({ length: 5 }, (_, i) => (
+  {Array.from({ length: Math.max(1, Math.ceil(deckCount / 8)) }, (_, i) => (
     <img
       src={cardBack}
       alt="デッキ"
