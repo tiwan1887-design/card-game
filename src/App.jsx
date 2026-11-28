@@ -43,7 +43,7 @@ function App() {
       alt="デッキ"
       className="deck-card"
       style={{
-  bottom: `${i * (deckCount > 10 ? 8 / (deckCount - 1) : 2)}px`
+  bottom: `${deckCount > 10 ? Math.min(i, 8) : i * 2}px`
 }}
       key={i}
     />
