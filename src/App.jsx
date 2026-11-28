@@ -1,3 +1,4 @@
+import cardBack from './assets/裏側.png'
 
 import './App.css'
 
@@ -32,6 +33,17 @@ function App() {
               <div className="zone monster-zone" key={i} />
             ))}
           </div>
+          <div className="deck-stack">
+  {Array.from({ length: 5 }, (_, i) => (
+    <img
+      src={cardBack}
+      alt="デッキ"
+      className="deck-card"
+      style={{ bottom: `${i * 2}px` }}
+      key={i}
+    />
+  ))}
+</div>
           <div className="player-info">PLAYER A　LP 8000</div>
         </div>
       </div>

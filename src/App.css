@@ -136,3 +136,22 @@
     padding: 8px;
   }
 }
+
+.deck-stack {
+  position: relative;
+  width: 65px;
+  height: 95px;
+  margin: 0 auto;
+}
+
+.deck-card {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 65px;
+  height: 95px;
+  object-fit: fill;
+  border: 1px solid #b9a77d;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px #000;
+}
