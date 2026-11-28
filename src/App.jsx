@@ -42,7 +42,9 @@ function App() {
       src={cardBack}
       alt="デッキ"
       className="deck-card"
-      style={{ bottom: `${i * 2}px` }}
+      style={{
+  bottom: `${i * (deckCount > 10 ? 18 / (deckCount - 1) : 2)}px`
+}}
       key={i}
     />
   ))}
