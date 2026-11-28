@@ -35,7 +35,7 @@ function App() {
               <div className="zone monster-zone" key={i} />
             ))}
           </div>
-          <div className="deck-count">{deckCount}枚</div>
+          
           <div className="deck-stack">
   {Array.from({ length: Math.max(1, Math.ceil(deckCount / 8)) }, (_, i) => (
     <img
@@ -46,6 +46,7 @@ function App() {
       key={i}
     />
   ))}
+  <div className="deck-count">{deckCount}枚</div>
 </div>
           <div className="player-info">PLAYER A　LP 8000</div>
         </div>
