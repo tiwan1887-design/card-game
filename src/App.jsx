@@ -37,7 +37,7 @@ function App() {
           </div>
           
           <div className="deck-stack">
-  {Array.from({ length: Math.max(1, Math.ceil(deckCount / 8)) }, (_, i) => (
+  {Array.from({ length: deckCount }, (_, i) => (
     <img
       src={cardBack}
       alt="デッキ"
@@ -46,7 +46,7 @@ function App() {
       key={i}
     />
   ))}
-  <div className="deck-count">{deckCount}枚</div>
+  <div className="deck-count">{deckCount}CARDS</div>
 </div>
           <div className="player-info">PLAYER A　LP 8000</div>
         </div>
