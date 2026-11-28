@@ -141,7 +141,7 @@
   position: relative;
   width: 65px;
   height: 95px;
-  margin: 0 auto;
+  margin: 0 10px 0 auto;
 }
 
 .deck-card {
